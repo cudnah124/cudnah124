@@ -1,16 +1,29 @@
-### 🛠 Languages & Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white&style=for-the-badge" />
+# Phan Duc Nha
+
+CS @ HCMUT
+
+**Research Domain:** Reinforcement Learning · Text2SQL · Data Mining
+
+### Building
+
+- **NineStudio** *(private · in progress)* — Agent-first educational video studio that turns HTML into deterministic MP4 lessons, verified automatically for layout overlaps, pacing stalls, and scene breaks.
+
+### Research
+
+- **LLR-GRPO:** Latent and Length Regularized GRPO for Advanced Mathematical Reasoning
+
+### Languages & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,docker,cpp,js,git" />
 </p>
 
-## 📫 Let's Connect
-<p align="center">
-  <a href="mailto:cudnah.124@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/hai-do-756758370/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+### Highlights
+
+- Top 10% Naver AI Hackathon (2025)
+- Innovation Quest Awardee — DOST HCMC (2025)
+- Top 20 Swin Hackathon (2026)
+- Top 30 EXACT Contest (2026)
+
+### Links
+
+[Portfolio](https://cudnah124.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/phanducnha) · [Email](mailto:kenzoku271@gmail.com)
